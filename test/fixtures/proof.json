@@ -1,0 +1,178 @@
+{
+  "schema": "logideal-deal-proof@1",
+  "core": "0.2.8",
+  "issuedAt": "2026-12-23T01:46:03.829Z",
+  "dealId": "deal_mxzh1foj_0_21f5dfe3",
+  "receipt": {
+    "schema": "logideal-deal-receipt@1",
+    "core": "0.2.8",
+    "issuedAt": "2026-12-23T01:46:03.829Z",
+    "dealId": "deal_mxzh1foj_0_21f5dfe3",
+    "recordHash": "d3e87b756c7f7d5e39a4b97c254b2483fddcf73ec021e04aa617114198db3ad5",
+    "amlPromptSha256": "1e97997935b396eafb3f792a228dbeb05a05a1942ae0287ceb10fe0b4a3cb537",
+    "amlPromptVersion": "AML_V1",
+    "record": {
+      "dealId": "deal_mxzh1foj_0_21f5dfe3",
+      "date": "2026-12-23T01:46:03.823Z",
+      "title": "Fixture: delivery verification",
+      "parties": [
+        "46ef1963deeaa5ea",
+        "c32d1286aae7a6d6"
+      ],
+      "asset": {
+        "kind": "file",
+        "name": "deliverable.txt",
+        "sha256": "8fbe3847a6b233acb2b03dfbfe3207ae0ef0476e21ba3172acd86ce31c6deb9d",
+        "size": 29,
+        "ref": "mxzh1fof_de8dd83c_deliverable.txt.enc",
+        "crypto": "aes-256-gcm",
+        "keyCommit": "a2037f3bf50f63279c47a642b8f248c9415d97f916c34ded6e686323d8aa1ac0",
+        "ciphertextSha256": "62ee5043e8374d4c02a73fbc3bd12ea0503a991b1674b98589e838daf26ebd71",
+        "mime": "text/plain",
+        "mimeFrom": "text",
+        "image": null
+      },
+      "coin": null,
+      "faceValue": "1 file",
+      "value": {
+        "kind": "file",
+        "amount": "1",
+        "unit": null,
+        "minConf": null
+      },
+      "payAmount": "1",
+      "outcome": "release",
+      "ratio": 1,
+      "reason": "mock: hero evidence says fulfilled",
+      "rating": null,
+      "dispute": null,
+      "amlFlags": [],
+      "amlPromptVersion": "AML_V1",
+      "clientSig": "74bcuJe95iT14GbiM0mztiVAIuC64rsLb4oAWChh4dflw3RR5Dz9qVPnxZPuWylJDw5/5HO08KcFHwI/TqvhCw==",
+      "heroSig": "ZilDxnK3JCkv+H5e7BQc9NZ/1NuZJZoD6NbpiT0VqPd9iw0VjRj/8XKRieZAO/j2B7V5/hgjOuBb3aO3CT73Ag==",
+      "test": false,
+      "proto": 1,
+      "appVersion": "0.2.8",
+      "settleConfirmedSig": {
+        "client": "yslasQXHzSv4UinMGc4+qLmuY+1pV3r8nk4uE/fDUUHG7etEYFoMdOY6JzRvyWNLJqN5YrAYL2e8MNjKCccHBQ==",
+        "hero": "8i/VqpoyXGzrV39wLs30XRTii5DSIJZy1B+aVA8YQlmgG1uGPMIzZXEqZsaf+hAaCV2NR/GSV40Z8LCdPUSDAA=="
+      },
+      "real": true,
+      "realLabel": "已核实"
+    },
+    "parties": {
+      "client": {
+        "walletId": "46ef1963deeaa5ea",
+        "publicKey": "MCowBQYDK2VwAyEA05a8oQMr6xszt2AzlRLN3+CDjumCssMsmxb9zW9J9Sw="
+      },
+      "hero": {
+        "walletId": "c32d1286aae7a6d6",
+        "publicKey": "MCowBQYDK2VwAyEAnFenR7Lz5uLpZQw6Zz0mRhiHj6BVkQ/ezyDPbw1WUOU="
+      }
+    }
+  },
+  "contract": {
+    "posted": {
+      "snapshot": {
+        "id": "deal_mxzh1foj_0_21f5dfe3",
+        "title": "Fixture: delivery verification",
+        "client": "46ef1963deeaa5ea",
+        "hero": null,
+        "designatedHero": null,
+        "asset": {
+          "kind": "file",
+          "name": "deliverable.txt",
+          "sha256": "8fbe3847a6b233acb2b03dfbfe3207ae0ef0476e21ba3172acd86ce31c6deb9d",
+          "size": 29,
+          "ref": "mxzh1fof_de8dd83c_deliverable.txt.enc",
+          "crypto": "aes-256-gcm",
+          "keyRef": "mxzh1fog_b77490b21a0d.key",
+          "keyCommit": "a2037f3bf50f63279c47a642b8f248c9415d97f916c34ded6e686323d8aa1ac0",
+          "ciphertextSha256": "62ee5043e8374d4c02a73fbc3bd12ea0503a991b1674b98589e838daf26ebd71",
+          "mime": "text/plain",
+          "mimeFrom": "text",
+          "image": null
+        },
+        "faceValue": "1 file",
+        "value": {
+          "kind": "file",
+          "amount": "1",
+          "unit": null,
+          "minConf": null
+        },
+        "terms": "The file is delivered and matches the agreed fixture payload.",
+        "timeoutSec": 3600,
+        "connector": null,
+        "test": false,
+        "proto": 1,
+        "appVersion": "0.2.8",
+        "state": "posted",
+        "createdAt": "2026-12-23T01:46:03.805Z"
+      },
+      "sig": "74bcuJe95iT14GbiM0mztiVAIuC64rsLb4oAWChh4dflw3RR5Dz9qVPnxZPuWylJDw5/5HO08KcFHwI/TqvhCw=="
+    },
+    "accepted": {
+      "snapshot": {
+        "id": "deal_mxzh1foj_0_21f5dfe3",
+        "title": "Fixture: delivery verification",
+        "client": "46ef1963deeaa5ea",
+        "hero": "c32d1286aae7a6d6",
+        "designatedHero": null,
+        "asset": {
+          "kind": "file",
+          "name": "deliverable.txt",
+          "sha256": "8fbe3847a6b233acb2b03dfbfe3207ae0ef0476e21ba3172acd86ce31c6deb9d",
+          "size": 29,
+          "ref": "mxzh1fof_de8dd83c_deliverable.txt.enc",
+          "crypto": "aes-256-gcm",
+          "keyRef": "mxzh1fog_b77490b21a0d.key",
+          "keyCommit": "a2037f3bf50f63279c47a642b8f248c9415d97f916c34ded6e686323d8aa1ac0",
+          "ciphertextSha256": "62ee5043e8374d4c02a73fbc3bd12ea0503a991b1674b98589e838daf26ebd71",
+          "mime": "text/plain",
+          "mimeFrom": "text",
+          "image": null
+        },
+        "faceValue": "1 file",
+        "value": {
+          "kind": "file",
+          "amount": "1",
+          "unit": null,
+          "minConf": null
+        },
+        "terms": "The file is delivered and matches the agreed fixture payload.",
+        "timeoutSec": 3600,
+        "connector": null,
+        "test": false,
+        "proto": 1,
+        "appVersion": "0.2.8",
+        "state": "accepted",
+        "createdAt": "2026-12-23T01:46:03.805Z"
+      },
+      "sig": "ZilDxnK3JCkv+H5e7BQc9NZ/1NuZJZoD6NbpiT0VqPd9iw0VjRj/8XKRieZAO/j2B7V5/hgjOuBb3aO3CT73Ag=="
+    }
+  },
+  "rail": {
+    "name": "file",
+    "receipt": {
+      "kind": "file-custody",
+      "sha256": "8fbe3847a6b233acb2b03dfbfe3207ae0ef0476e21ba3172acd86ce31c6deb9d",
+      "claimableBy": "c32d1286aae7a6d6",
+      "claim": "hero 用 download 端点解密取走，取走即焚",
+      "executable": false,
+      "note": "这是放行授权与领取凭证；真正“钱动了”发生在 hero 解密取走时，回执不冒充链上事实",
+      "amount": "1",
+      "v": 1,
+      "rail": "file",
+      "phase": "release",
+      "dealId": "deal_mxzh1foj_0_21f5dfe3",
+      "unit": null,
+      "proof": {
+        "type": "sha256",
+        "value": "8fbe3847a6b233acb2b03dfbfe3207ae0ef0476e21ba3172acd86ce31c6deb9d"
+      },
+      "bodySha256": null,
+      "recordHash": null,
+      "at": "2026-12-23T01:46:03.823Z"
+    }
+  }
+}

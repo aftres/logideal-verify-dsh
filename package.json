@@ -1,0 +1,48 @@
+{
+  "name": "logideal-verify-dsh",
+  "version": "0.1.0",
+  "description": "Read-only DeepSeek Harness plugin: verify LogiDeal Deal Receipt v1 and Deal Proof v1 offline, with no wallet, keys, files, or network.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0 <0.4.0",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/verify.test.js"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "logideal",
+    "receipt",
+    "verification",
+    "offline"
+  ],
+  "author": "aftres",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aftres/logideal-verify-dsh.git"
+  },
+  "homepage": "https://github.com/aftres/logideal-verify-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/aftres/logideal-verify-dsh/issues"
+  }
+}
