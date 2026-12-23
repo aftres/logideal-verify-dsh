@@ -61,3 +61,7 @@ The tests cover valid receipt/proof fixtures, receipt and proof tampering, malfo
 The verifier under `lib/` is vendored from [LogiDeal v0.2.8](https://github.com/aftres/logideal) (`src/deal-receipt.js`, `src/deal-proof.js`, `src/canonical.js`, `src/value.js`, `src/receipt.js`, plus the read-only key helpers from `src/peer.js` / `src/wallet.js`). It is trimmed to the pure verification path; no wallet, storage, or settlement code is included. LogiDeal itself is not required to install or run this plugin.
 
 This project is licensed under AGPL-3.0-only, matching LogiDeal.
+
+## Directory listing
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
